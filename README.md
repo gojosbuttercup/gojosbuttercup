@@ -1,12 +1,19 @@
-# React + Vite
+### Hi, I'm Saketh 👋
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Computer Science & Data Science undergrad at **MGIT, Hyderabad**, building multi-agent AI architectures, RAG pipelines, and full-stack data applications.
 
-Currently, two official plugins are available:
+**Experience**
+- **IIT Hyderabad** — Deep learning & facial emotion recognition research intern
+- **Jio Platforms & HCLTech** — Software & AI engineering intern
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Core Stack**
+`Python` · `Java` · `R` · `SQL` · `FastAPI` · `PostgreSQL` · `Docker` · `n8n`
 
-## Expanding the ESLint configuration
+**What I Build**
+- Autonomous multi-agent LLM workflows (Researcher–Planner–Reviewer pipelines)
+- Retrieval-Augmented Generation (RAG) backends with vector search
+- Multi-destination route optimization engines
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+📫 **Connect:** [LinkedIn](https://linkedin.com/in/saketh-chakravarthy) · [Email](mailto:sakethchakravarthy0@gmail.com)
